@@ -1,0 +1,5 @@
+{
+  "name": "Monitor de Recursos do Computador",
+  "description": "Uma ferramenta de diagnóstico e monitoramento de sistema desenvolvida em Python utilizando a biblioteca psutil.",
+  "requestFramePermissions": []
+}
